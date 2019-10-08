@@ -1,2 +1,2 @@
 Welcome to the feuddle wiki!
-![](square01x01.jpeg)
+![square 1](square01x01.jpeg)
